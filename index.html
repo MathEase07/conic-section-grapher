@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1.0" />
+<title>Conic Sections Grapher</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/jsxgraph@1.4.3/distrib/jsxgraphcore.js"></script>
+</head>
+<body>
+<div class="wrap">
+  <h2>Conic Sections Grapher</h2>
+  <div class="controls">
+    <label for="shape">Select shape:</label>
+    <select id="shape">
+      <option value="circle">Circle</option>
+      <option value="ellipse">Ellipse</option>
+      <option value="parabola">Parabola (vertical)</option>
+      <option value="hyperbola">Hyperbola (horizontal)</option>
+    </select>
+    <div id="params"></div>
+    <div class="buttons">
+      <button id="addBtn">Add (keep existing)</button>
+      <button id="clearBtn">Clear</button>
+      <button id="sampleBtn">Sample</button>
+    </div>
+    <p class="hint">Change parameters and the conic updates automatically. Use "Add" to overlay multiple conics.</p>
+  </div>
+  <div id="board" class="board"></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
